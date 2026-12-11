@@ -12,13 +12,13 @@ Interests: Exploratory Data Analysis, Learning Coding / Programming Languages, D
 Through my Introduction to Data Science class at Notre Dame, I did 4 coding projects on different topics within data science, with the final project being a machine learning application. I have attached the links to all of my projects below. Please feel free to take a look!
 
 Project 1:
-**Portfolio Update 1: Interactive App Development**
+**Portfolio Update 1: Interactive App Development:**
 This portfolio update was to set up my main Data Science portfolio on GitHub, using the Palmer's Penguins dataset in the project
 <img width="3887" height="2502" alt="image" src="https://github.com/user-attachments/assets/1774d7d5-3d8f-46b0-ae01-296bd1d631d3" />
 Credit and All Rights Reserved to Allison Horst
 https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-Data-Science-Portfolio
 
-**Portfolio Update 2: Tidy Data**
+**Portfolio Update 2: Tidy Data:**
 This portfolio update was a tidy data project
 https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-Data-Science-Portfolio/tree/main/TidyData-Project
 
