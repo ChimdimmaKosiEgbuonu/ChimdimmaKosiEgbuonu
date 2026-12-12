@@ -23,7 +23,7 @@ Credit and All Rights Reserved to Allison Horst
 
 
 **Portfolio Update 2 - Tidy Data:**
-This portfolio update was a tidy data project to further develop skills in Streamlit app development with tidy data principles.
+This portfolio update was a tidy data project to further develop skills and increase understanding of tidy data principles using the Mutant Moneyball dataset from the X-Men.
 https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-Data-Science-Portfolio/tree/main/TidyData-Project
 
 **Porfolio Update 3 - Supervised Machine Learning (ML) Streamlit App:**
@@ -32,7 +32,7 @@ https://egbuonu-data-science-portfolio-flower.streamlit.app/
 
 **Porfolio Update 4 - Final Project - Unsupervised Machine Learning (ML) Streamlit App:**
 Description: This unsupervised machine learning (ML) app takes in a dataset, whether selected by the user or using the sample dataset on red wine quality provided. This app builds on what I have learned about ML through getting hands-on with the unsupervised part of machine learning and learning how it works in application form, such as by working with K-means clustering, hierarchical clustering, and PCA. Additionally, it builds on what I have learned through my data science course through gaining more experience in coding specifically for unsupervised ML,working in Streamlit for unsupervised ML app development, and interactive machine learning.
-[https://egbuonu-data-science-portfolio-flower.streamlit.app/
+https://egbuonu-data-science-portfolio-redwine.streamlit.app/
 
 # Links to Repositories
 Elements of Computing II (Python, Spring 2026): https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-elements-of-computing-ii
