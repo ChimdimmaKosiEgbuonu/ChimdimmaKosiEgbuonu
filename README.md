@@ -17,7 +17,7 @@ Through my Introduction to Data Science class at Notre Dame, I did 4 coding proj
 This portfolio update was to gain experience with interactive app development in Streamlit, using the Palmer's Penguins dataset to allow user interaction with the interactive features.
 <img width="3887" height="2502" alt="image" src="https://github.com/user-attachments/assets/1774d7d5-3d8f-46b0-ae01-296bd1d631d3" />
 Credit and All Rights Reserved to Allison Horst
-https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-Data-Science-Portfolio
+https://egbuonu-data-science-portfolio-ewezmmfmdaqe2ydrlv75ij.streamlit.app/
 
 **Portfolio Update 2 - Tidy Data:**
 This portfolio update was a tidy data project to further develop skills in Streamlit app development with tidy data principles.
