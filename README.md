@@ -8,6 +8,8 @@ Major / Minors: Major in Global Affairs, Minors in Data Science and Computing & 
 
 Interests: Exploratory Data Analysis, Learning Coding / Programming Languages, Data Visualization
 
+Skills: Python, SQL, Streamlit, Data Visualization, Data Analysis
+
 # At A Glance
 Through my Introduction to Data Science class at Notre Dame, I did 4 coding projects on different topics within data science, with the final project being a machine learning application. I have attached the links to all of my projects below. Please feel free to take a look!
 
@@ -31,13 +33,10 @@ This portfolio update was an unsupervised machine learning (ML) Streamlit app
 
 Description: This unsupervised machine learning (ML) app takes in a dataset, whether selected by the user or using the sample dataset on red wine quality provided. This app builds on what I have learned about ML through getting hands-on with the unsupervised part of machine learning and learning how it works in application form, such as by working with K-means clustering, hierarchical clustering, and PCA. Additionally, it builds on what I have learned through my data science course through gaining more experience in coding specifically for unsupervised ML,working in Streamlit for unsupervised ML app development, and interactive machine learning.
 
-# Links to Portfolios
+# Links to Repositories
 Elements of Computing II (Python, Spring 2026): https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-elements-of-computing-ii
+
 Introduction to Data Science (Fall 2026): https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-Data-Science-Portfolio
-
-## Skills:
-
-Python, SQL, Streamlit, Data Visualization, Data Analysis
 
 ## Contact:
 
